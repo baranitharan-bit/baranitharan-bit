@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi 👋 I'm Baranitharan
 
-<!--
-**baranitharan-bit/baranitharan-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer | AI Enthusiast | Problem Solver 🚀
 
-Here are some ideas to get you started:
+I’m a **Full Stack Developer** passionate about building modern, scalable, and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Stack
+
+**Frontend**
+
+* React
+* TypeScript
+* JavaScript
+* HTML5
+* CSS3
+* Tailwind CSS
+
+**Backend**
+
+* Node.js
+* Express.js
+* Python
+
+**Database**
+
+* PostgreSQL
+* MySQL
+
+**Tools & Technologies**
+
+* Git & GitHub
+* REST APIs
+* Vite
+* Prisma
+* Docker
+
+### 🚀 Featured Projects
+
+* 🏦 **Banking Dashboard Simulator** — Full-stack banking application with dashboard, transactions, cards, budget and authentication features.
+* 🧠 **AI Quiz Arena** — Interactive AI-powered quiz application with interesting knowledge-based questions.
+* 💼 **Barani Portfolio** — Personal developer portfolio showcasing my skills and projects.
+
+### 🎯 What I Do
+
+* Build full-stack web applications
+* Develop REST APIs and backend services
+* Design responsive and modern user interfaces
+* Work with databases and authentication
+* Build AI-powered applications and projects
+
+### 📫 Connect With Me
+
+* 🌐 Portfolio: Add your portfolio link here
+* 💼 LinkedIn: Add your LinkedIn link here
+* 📧 Email: [baranisathaiya06@gmail.com](mailto:baranisathaiya06@gmail.com)
+
+---
+
+⭐ Thanks for visiting my profile!
